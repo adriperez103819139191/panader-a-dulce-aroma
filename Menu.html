@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú Dulce Aroma</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h1>Panadería Dulce Aroma</h1>
+    <h2> Menú </h2>
+
+    <p>¡Elige tu favorito!</p>
+
+    <table>
+        <tr>
+            <td>
+                <img src="imagenes/imagen3.jpg" width="130" alt="Conchas">
+                <h3>Conchas</h3>
+                <p>$8</p>
+                <button onclick="agregar('Conchas', 12)">Agregar al carrito</button>
+            </td>
+
+            <td>
+                <img src="imagenes/imagen4.jpg" width="130" alt="Pan dulce">
+                <h3>Pan dulce</h3>
+                <p>$10</p>
+                <button onclick="agregar('Pan dulce', 15)">Agregar al carrito</button>
+            </td>
+
+        </tr>
+
+        <tr>
+            <td>
+                <img src="imagenes/imagen5.jpg" width="130" alt="Pastel de zanahoria">
+                <h3>Pastel de zanahoria</h3>
+                <p>$380</p>
+                <button onclick="agregar('Pastel de zanahoria', 80)">Agregar al carrito</button>
+            </td>
+
+            <td>
+                <img src="imagenes/imagen6.jpg" width="130" alt="Gelatina">
+                <h3>Gelatina</h3>
+                <p>$250</p>
+                <button onclick="agregar('Gelatina', 20)">Agregar al carrito</button>
+            </td>
+        </tr>
+    </table>
+
+    <h2>Carrito de compras</h2>
+
+    <table border="1">
+        <tr>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Cantidad</th>
+            <th>Subtotal</th>
+            <th>Eliminar</th>
+        </tr>
+
+        <tbody id="carrito"></tbody>
+    </table>
+
+    <h3 id="total">Total: $0</h3>
+
+    <button onclick="vaciarCarrito()">Vaciar carrito</button>
+    <button onclick="generarTicket()">Generar ticket</button>
+
+    <h2 id="tituloTicket" style="display:none;">♡ DULCE AROMA ♡</h2>
+
+    <h3 id="subtituloTicket" style="display:none;">Ticket de compra</h3>
+
+    <p id="gracias" style="display:none;">¡Gracias por tu compra!</p>
+
+    <p id="contenidoTicket"></p>
+
+    <h3 id="totalTicket"></h3>
+
+    <button id="imprimir" style="display:none;" onclick="window.print()">
+        Imprimir ticket
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
